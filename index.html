@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Technology & Equipment | Bashademy</title>
+    <style>
+        /* Base Theme & Typography matching Bashademy */
+        :root {
+            --primary-color: #0f172a; /* Dark tech slate */
+            --accent-color: #2563eb; /* Tech blue */
+            --accent-hover: #1d4ed8;
+            --text-main: #334155;
+            --text-light: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            color: var(--text-main);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        /* Reusable Classes */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+            font-size: 1.1rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&q=80') center/cover;
+            color: var(--white);
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+            color: #cbd5e1;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* Partnership Banner */
+        .partnership-banner {
+            background-color: var(--bg-light);
+            padding: 60px 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .partnership-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .partnership-text {
+            max-width: 600px;
+        }
+
+        .partnership-text h2 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .taishan-badge {
+            background: var(--white);
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+            border: 2px solid #fee2e2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .taishan-badge span {
+            font-size: 1.1rem;
+            color: var(--text-main);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Services & Products Grid */
+        .services-section {
+            padding: 80px 20px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--white);
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 30px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            border-color: var(--accent-color);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            font-size: 1.25rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* CTA / Contact Section */
+        .cta-section {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            color: #94a3b8;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .partnership-content { text-align: center; flex-direction: column; }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Sports Technology Without Limits</h1>
+            <p>Empowering athletes, schools, and organizations with cutting-edge software, advanced hardware, and world-class sporting equipment.</p>
+            <a href="#contact" class="btn-primary">Explore Our Solutions</a>
+        </div>
+    </section>
+
+    <section class="partnership-banner">
+        <div class="container partnership-content">
+            <div class="partnership-text">
+                <h2>Official Taishan Sports Reseller</h2>
+                <p>We are proud to be an authorized reseller for <strong>Taishan Sports Goods Company</strong>, China's premier manufacturer of high-performance sporting equipment. Through this partnership, we bring Olympic-standard gymnastics and sporting hardware directly to Sri Lanka.</p>
+            </div>
+            <div class="taishan-badge">
+                <img src="https://www.taishansports.cn/application/index/static/image/logo.png" alt="Taishan Sports" width="150" style="display: block; max-width: 150px; height: auto; border: 0; margin: 0 auto;">
+                <span>Authorized Reseller</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section container">
+        <h2 class="section-title">Our Sports Solutions</h2>
+        <p class="section-subtitle">Bridging the gap between athletic performance and digital innovation. We provide an end-to-end ecosystem for the modern sports industry.</p>
+        
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Sports Software Development</h3>
+                <p>Custom-built software solutions designed for the sports industry. From performance tracking analytics and club management systems to biomechanics learning platforms, we digitize the athletic experience.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h3>Sports Tech Hardware</h3>
+                <p>Advanced hardware solutions that measure, monitor, and improve performance. We supply and integrate smart sensors, timing systems, and embedded hardware for training facilities.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-dumbbell"></i>
+                </div>
+                <h3>Gymnastics Equipment</h3>
+                <p>Professional-grade gymnastics apparatus and training gear. We supply robust, safety-certified equipment suitable for schools, local gym clubs, and professional competitive arenas.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-volleyball"></i>
+                </div>
+                <h3>General Sports Equipment</h3>
+                <p>Beyond specialized tech, we distribute high-quality, durable sports goods and equipment for various disciplines, ensuring athletes have the best tools to succeed.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <h2>Ready to Upgrade Your Sports Facility?</h2>
+            <p>Whether you need custom sports software, IoT hardware, or professional Taishan gymnastics equipment, our team is ready to help.</p>
+            <a href="mailto:info@bashademy.com" class="btn-primary">Contact Us Today</a>
+        </div>
+    </section>
+
+</body>
+</html>
